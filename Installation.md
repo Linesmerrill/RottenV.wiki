@@ -3,8 +3,8 @@
 ## Steps:
 
 1. Add the following resources as dependencies for RottenV
-  - https://github.com/overextended/oxmysql/releases
-  - https://github.com/SWRP-PUBLIC/pogressBar/releases
+  - [oxmysql](https://github.com/overextended/oxmysql/releases) - For the MySQL drivers and packages
+  - [pogressBar](https://github.com/SWRP-PUBLIC/pogressBar/releases)
   - MySQL database (need help, see [How to install MySQL for FiveM](#how-to-install-mysql-for-fivem)
 
 2. Start the server and verify that there are no errors in the logs
