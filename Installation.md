@@ -1,0 +1,21 @@
+# How to install this and make it run correctly
+
+## Steps:
+
+1. Add the following resources as dependencies for RottenV
+  - https://github.com/overextended/oxmysql/releases
+  - https://github.com/SWRP-PUBLIC/pogressBar/releases
+  - MySQL database (need help, see [How to install MySQL for FiveM](#how-to-install-mysql-for-fivem)
+
+1. Start the server and verify that there are no errors in the logs
+
+## How to Install MySQL for FiveM
+
+### Prerequisites
+
+- [XAMPP](https://www.apachefriends.org/) - For running the MySQL database
+- [HeidiSQL](https://www.heidisql.com/download.php) - For viewing the tables and running SQL queries
+
+> For a step-by-step guide to getting this up and running, check out this video [How to install & setup MySQL for FiveM](https://youtu.be/vD6jvqXDh58)
+
+
