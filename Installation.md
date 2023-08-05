@@ -23,11 +23,13 @@
 From inside the HeidiSQL UI. Click on Query -> New query tab (or Ctrl+T). Then run the following command to create a new Database
 
 ```
-CREATE DATABASE \`fivem\`
+CREATE DATABASE `fivem`
 ```
 
 ### Add Database Connection string to FiveM `server.cfg`
 
-`set mysql_connection_string "user=root;password=;host=localhost;port=3306;database=fivem"`
+```
+set mysql_connection_string "user=root;password=;host=localhost;port=3306;database=fivem"
+```
 
 
