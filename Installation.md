@@ -7,7 +7,7 @@
   - https://github.com/SWRP-PUBLIC/pogressBar/releases
   - MySQL database (need help, see [How to install MySQL for FiveM](#how-to-install-mysql-for-fivem)
 
-1. Start the server and verify that there are no errors in the logs
+2. Start the server and verify that there are no errors in the logs
 
 ## How to Install MySQL for FiveM
 
