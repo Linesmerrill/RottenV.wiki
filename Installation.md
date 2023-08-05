@@ -22,7 +22,7 @@
 
 From inside the HeidiSQL UI. Click on Query -> New query tab (or Ctrl+T). Then run the following command to create a new Database
 
-`CREATE DATABASE \`fivem\``
+``CREATE DATABASE `fivem```
 
 ### Add Database Connection string to FiveM `server.cfg`
 
