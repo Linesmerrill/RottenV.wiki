@@ -26,6 +26,10 @@ From inside the HeidiSQL UI. Click on Query -> New query tab (or Ctrl+T). Then r
 CREATE DATABASE `fivem`
 ```
 
+### Populate the Database with the included `sql` file
+
+Open the [database.sql](https://github.com/Linesmerrill/RottenV/blob/master/database.sql) file and run the included sql inside HeidiSQL to populate the database with the proper tables.
+
 ### Add Database Connection string to FiveM `server.cfg`
 
 ```
